@@ -12,6 +12,8 @@ Requer macOS 14 ou posterior. O mesmo instalador funciona em Macs com Apple Sili
 2. Arraste o Lotecando para a pasta Aplicativos e abra o aplicativo dessa pasta.
 3. Para experimentar, copie `Exemplo.jgo` e `Exemplo.vol` para a mesma pasta no Mac e abra `Exemplo.jgo` no Lotecando.
 
+A versão 0.4.0 tem assinatura Developer ID e está sem notarização da Apple. O Gatekeeper pode bloquear a primeira abertura após o download.
+
 ## Atualizações
 
 Se você usa a versão 0.3.0 ou anterior, instale a 0.4.0 pelo link acima uma vez para ativar o novo atualizador.
